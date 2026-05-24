@@ -1,0 +1,19 @@
+{
+  "name": "nowy-projekt",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.0",
+    "tailwindcss": "^4.3.0",
+    "vite": "^5.4.10"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.20"
+  }
+}

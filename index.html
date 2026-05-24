@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kalkulator urodzin</title>
+    <script type="module" src="/main.js"></script>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body class="p-8">
+    <h1 class="text-2xl font-bold text-primary mb-6">Kalkulator urodzin</h1>
+
+    <div>
+      <label for="dzien">Dzień urodzenia:</label>
+      <input type="number" id="dzien" min="1" max="31" placeholder="np. 15" class="border p-2 mx-2" />
+
+      <label for="miesiac">Miesiąc urodzenia:</label>
+      <input type="number" id="miesiac" min="1" max="12" placeholder="np. 6" class="border p-2 mx-2" />
+
+      <button id="przyciskWyslij" class="bg-blue-300 p-4 mt-4">
+        Oblicz!
+      </button>
+    </div>
+
+    <dialog id="oknoWynikow" class="bg-gray-200 p-6 rounded-lg w-80 shadow-xl backdrop:bg-black/50">
+      <div class="flex justify-end">
+        <button id="przyciskZamknij" class="font-bold text-lg">✕</button>
+      </div>
+      <p id="tekstWyniku" class="text-red-600 text-lg mt-2"></p>
+      <p id="tekstTygodni" class="text-red-600 text-lg mt-2"></p>
+    </dialog>
+  </body>
+</html>
